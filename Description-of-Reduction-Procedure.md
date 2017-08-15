@@ -1,5 +1,5 @@
 * First, obtain the data from MAST (https://archive.stsci.edu/hst/).
-* The directory structure should look like:
+* The directory structure should look like:  
   ProposalID/GalaxyID/raw/ ->>>raw files go in here
   ProposalID/GalaxyID/reduced/ ->>>cphot/runphot/runfake files go in here
 * Then, we need to create input files for DOLHPOT: 
